@@ -1,0 +1,24 @@
+project_id = "mercado-livre-affiliate-store"
+
+[api]
+enabled = true
+schemas = ["public"]
+extra_search_path = ["public"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:5174"
+additional_redirect_urls = ["http://localhost:5174"]
+
+[functions.import-product]
+verify_jwt = true
+
+[functions.run-scheduler]
+verify_jwt = true
+
+[functions.refresh-product]
+verify_jwt = true
+
+[functions.quality-check]
+verify_jwt = true
